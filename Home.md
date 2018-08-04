@@ -11,7 +11,7 @@ With the ptools gem, you can use the `File.which` method to achieve the same beh
 ```
 # Examples:
 
- # => '/usr/bin/ruby'
+# => '/usr/bin/ruby'
 File.which('ruby')
 
 # => Only search the specified path
