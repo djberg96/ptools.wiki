@@ -8,6 +8,13 @@ As any Unix user knows, the `which` command is a handy shell command for finding
 
 With the ptools gem, you can use the `File.which` method to achieve the same behavior. You may optionally specify a custom `PATH` setting that will be used instead of your default environment settings.
 
-Example 1:
+```
+# Examples:
+
+File.which('ruby') # => '/usr/bin/ruby'
+File.which('ruby', '/usr/bin;/usr/sbin') # => Only search the specified path
+```
+
+On MS Windows, you can optionally omit the extension. So, you can do `File.which('ruby')` or `File.which('ruby.exe')` as you prefer. It will automatically look for an executable with `.exe`, `.bat` or `.com` extensions.
 
 
