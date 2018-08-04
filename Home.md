@@ -11,8 +11,11 @@ With the ptools gem, you can use the `File.which` method to achieve the same beh
 ```
 # Examples:
 
-File.which('ruby') # => '/usr/bin/ruby'
-File.which('ruby', '/usr/bin;/usr/sbin') # => Only search the specified path
+ # => '/usr/bin/ruby'
+File.which('ruby')
+
+# => Only search the specified path
+File.which('ruby', '/usr/bin;/usr/sbin')
 ```
 
 On MS Windows, you can optionally omit the extension. So, you can do `File.which('ruby')` or `File.which('ruby.exe')` as you prefer. It will automatically look for an executable with `.exe`, `.bat` or `.com` extensions.
