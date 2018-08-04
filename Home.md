@@ -2,7 +2,7 @@
 
 The ptools gem adds a series of handy singleton methods to the `File` class for Ruby.
 
-### which
+### File.which
 
 As any Unix user knows, the `which` command is a handy shell command for finding where a given binary is, if it can be found at all, e.g. `which ruby` => `/usr/bin/ruby`. In cases where multiple versions exist, it will tell you which one is first within your `PATH`.
 
