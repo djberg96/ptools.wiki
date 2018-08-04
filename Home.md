@@ -1,6 +1,6 @@
 # PTOOLS
 
-The ptools gem adds a series of handy singleton methods to the `File` class for Ruby.
+The ptools gem adds a series of handy singleton methods to the `File` class for Ruby. All methods are cross-platform, despite any that may have names derived from Unix shell commands.
 
 ### File.which
 
@@ -20,7 +20,7 @@ File.which('ruby', '/usr/bin;/usr/sbin')
 
 ### MS Windows
 
-Yes, this code is cross platform. On MS Windows, you can optionally omit the extension. So, you can do `File.which('ruby')` or `File.which('ruby.exe')` as you prefer.
+On MS Windows, you can optionally omit the extension for the executable that you're searching for. So, you can do `File.which('ruby')` or `File.which('ruby.exe')` as you prefer.
 
 It will automatically look for an executable with `.exe`, `.com` or `.bat` extensions (in that order) if you do not supply one.
 
