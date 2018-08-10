@@ -13,7 +13,7 @@ File.which('ruby')
 File.which('ruby', '/usr/bin;/usr/sbin')
 ```
 
-MS Windows
+### MS Windows
 
 On MS Windows, you can optionally omit the extension for the executable that you're searching for. So, you can do File.which('ruby') or File.which('ruby.exe') as you prefer.
 
