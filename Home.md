@@ -2,6 +2,7 @@
 
 The ptools gem adds a series of handy singleton methods to the `File` class for Ruby. All methods are cross-platform, despite any that may have names derived from Unix shell commands.
 
+[File.image?](https://github.com/djberg96/ptools/wiki/File.image%3F)
+
 [File.which](https://github.com/djberg96/ptools/wiki/File.which)
 
-[File.image?](https://github.com/djberg96/ptools/wiki/File.image%3F)
