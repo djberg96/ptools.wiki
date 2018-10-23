@@ -1,4 +1,4 @@
-The `File.null` method returns the null device (bitbucket) for your particular system.
+The `File.null` method returns the null device (bitbucket) for your particular system. There's also the `File.null_device` alias.
 
 ```
 # Examples:
