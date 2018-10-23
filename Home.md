@@ -10,3 +10,5 @@ The ptools gem adds a series of handy singleton methods to the `File` class for 
 
 [File.which](https://github.com/djberg96/ptools/wiki/File.which)
 
+[File.null](https://github.com/djberg96/ptools/wiki/File.null)
+
