@@ -12,4 +12,4 @@ File.null # => 'NUL'
 File.null # => '/dev/null'
 ```
 
-Note that this method is no longer necessary since more recent versions of Ruby now have the `IO::NULL` constant.
+Note that this method is no longer necessary if you are using a recent version of Ruby, which now has the `IO::NULL` constant.
