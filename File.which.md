@@ -15,6 +15,6 @@ File.which('ruby', '/usr/bin;/usr/sbin')
 
 ### MS Windows
 
-On MS Windows, you can optionally omit the extension for the executable that you're searching for. So, you can do File.which('ruby') or File.which('ruby.exe') as you prefer.
+On MS Windows, you can optionally omit the extension for the executable that you're searching for. So, you can do `File.which('ruby')` or `File.which('ruby.exe')` as you prefer.
 
-It will automatically look for an executable with .exe, .com or .bat extensions (in that order) if you do not supply one.
+It will automatically look for an executable with `.exe`, `.com` or `.bat` extensions (in that order) if you do not supply one.
