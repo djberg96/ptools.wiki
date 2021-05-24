@@ -4,6 +4,8 @@ The ptools gem adds a series of handy singleton methods to the `File` class for 
 
 * [File.binary?](https://github.com/djberg96/ptools/wiki/File.binary%3F)
 
+* [File.head](https://github.com/djberg96/ptools/wiki/File.head)
+
 * [File.image?](https://github.com/djberg96/ptools/wiki/File.image%3F)
 
 * [File.whereis](https://github.com/djberg96/ptools/wiki/File.whereis)
